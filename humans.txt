@@ -1,0 +1,11 @@
+/* TEAM */
+Creator: Afsal S (Afsal Abba)
+Role: Tradesman (Machinist), TKM College of Engineering
+Site: https://machinisthands.github.io/afsal/
+Location: Kollam, Kerala, India
+
+/* SITE */
+Last update: 2026/12/10
+Language: English
+Standards: HTML5, CSS3
+Built with: hand-written HTML, CSS and JavaScript, with the help of AI tools
